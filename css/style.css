@@ -752,7 +752,7 @@ nav ul a.active {
     color: var(--ink);
     display: grid;
     gap: 1.5rem;
-    grid-template-columns: 64px minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) auto;
     padding: 2.2rem 0;
     text-decoration: none;
     transition: color 160ms ease, padding 160ms ease;
@@ -761,11 +761,6 @@ nav ul a.active {
 .contact-link:hover {
     color: var(--blue);
     padding-left: 0.7rem;
-}
-
-.contact-number {
-    color: var(--blue);
-    font-family: var(--serif);
 }
 
 .contact-text {
@@ -1091,7 +1086,6 @@ footer a {
 
     .contact-link {
         gap: 0.8rem;
-        grid-template-columns: 32px minmax(0, 1fr) auto;
     }
 
     .assignment-grid {
