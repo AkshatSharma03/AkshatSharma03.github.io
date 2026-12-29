@@ -7,18 +7,23 @@
     <title>Data Science Coursework | Akshat Sharma</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css?v=20261210-portfolio">
-    <link rel="stylesheet" href="css/comic.css">
+    <link rel="stylesheet" href="css/comic.css?v=nav1">
+    <script defer src="navigation.js"></script>
 </head>
-<body>
+<body class="inner assignments">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
         <nav aria-label="Primary navigation">
             <a class="site-name" href="index.html">Akshat Sharma</a>
-            <ul>
+            <button type="button" hidden aria-expanded="false" aria-controls="site-links">Menu</button>
+            <ul id="site-links">
                 <li><a href="projects.html">Work</a></li>
+                <li><a href="work-experience.html">Experience</a></li>
                 <li><a href="research.html">Research</a></li>
                 <li><a href="publications.html">Publications</a></li>
                 <li><a href="writing.html">Writing</a></li>
+                <li><a href="speaking.html">Speaking</a></li>
+                <li><a href="assignments.html" aria-current="page">Coursework</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
@@ -28,6 +33,15 @@
         <div class="page-header">
             <h1>Data science <span>coursework</span></h1>
         </div>
+
+        <nav class="highlights overview" aria-label="On this page">
+            <a href="#kmeans"><strong>Clustering</strong>K-means visualization and demo</a>
+            <a href="#text-mining"><strong>Text mining</strong>Latent semantic analysis and demo</a>
+            <a href="#analysis"><strong>Full-stack analysis</strong>Explore the midterm project</a>
+            <a href="#prediction"><strong>Prediction</strong>Customer churn modeling</a>
+            <a href="#neural"><strong>Neural networks</strong>Advanced data science coursework</a>
+            <a href="#images"><strong>Image search</strong>Google image search project</a>
+        </nav>
         <div class="course-banner">
             <strong>CS506: Data Science Tools and Applications</strong><br>
             Boston University assignments in data preparation, numerical methods, machine learning, and applied analysis.
@@ -41,7 +55,7 @@
                 <h3>Python Basics</h3>
                 <p>Python script that adds two numbers together and prints the sum, establishing environment setup.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-0.git" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-0.git" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
@@ -50,17 +64,17 @@
                 <h3>Elevator Optimization</h3>
                 <p>Finds the optimal location to stand in the CDS building at BU while waiting for one of the 6 elevators.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment1/tree/main" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment1/tree/main" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
-            <div class="assignment-card">
+            <div id="kmeans" class="assignment-card">
                 <div class="assignment-num">Assignment 2</div>
                 <h3>KMeans Visualization</h3>
                 <p>Interactive web app demonstrating KMeans clustering using various initialization methods.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-2/tree/main" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
-                    <a href="https://youtu.be/Uve7_Xx8nSc" target="_blank" rel="noopener noreferrer" class="link-btn">Demo -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-2/tree/main" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
+                    <a href="https://youtu.be/Uve7_Xx8nSc" target="_blank" rel="noopener noreferrer" class="link-btn">Demo ↗</a>
                 </div>
             </div>
 
@@ -69,35 +83,35 @@
                 <h3>SVD from Scratch</h3>
                 <p>Implemented the Singular Value Decomposition (SVD) algorithm mathematically from scratch.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-3" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-3" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
-            <div class="assignment-card">
+            <div id="text-mining" class="assignment-card">
                 <div class="assignment-num">Assignment 4</div>
                 <h3>LSA (Text Mining)</h3>
                 <p>Explored text mining using Latent Semantic Analysis to uncover hidden relationships in document sets.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-4" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
-                    <a href="https://youtu.be/lqP0bASzrus" target="_blank" rel="noopener noreferrer" class="link-btn">Demo -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-4" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
+                    <a href="https://youtu.be/lqP0bASzrus" target="_blank" rel="noopener noreferrer" class="link-btn">Demo ↗</a>
                 </div>
             </div>
 
-            <div class="assignment-card">
+            <div id="prediction" class="assignment-card">
                 <div class="assignment-num">Assignment 5</div>
                 <h3>Churn Prediction</h3>
                 <p>Predicted customer churn using K-Nearest Neighbors (KNN) algorithms on real-world datasets.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-5/tree/main" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-5/tree/main" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
-            <div class="assignment-card featured full-width">
+            <div id="analysis" class="assignment-card featured full-width">
                 <div class="assignment-num">Midterm Project</div>
                 <h3>Full-Stack Data Analysis</h3>
                 <p>Comprehensive project integrating multiple data science tools to analyze a large dataset using the full CS506 stack.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-midterm" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-midterm" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
@@ -111,7 +125,7 @@
                 <h3>Advanced Analysis</h3>
                 <p>Deep dive into statistical analysis and feature engineering techniques.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-7" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-7" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
@@ -120,25 +134,25 @@
                 <h3>Logistic Regression</h3>
                 <p>Implementation and optimization of Logistic Regression models.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-8" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-8" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
-            <div class="assignment-card">
+            <div id="neural" class="assignment-card">
                 <div class="assignment-num">Assignment 9</div>
                 <h3>Neural Networks</h3>
                 <p>Building and training Neural Networks for complex pattern recognition.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-9" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-9" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
-            <div class="assignment-card">
+            <div id="images" class="assignment-card">
                 <div class="assignment-num">Assignment 10</div>
                 <h3>Google Image Search</h3>
                 <p>Developing an image retrieval system similar to Google Images.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-10" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-assignment-10" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
@@ -147,13 +161,14 @@
                 <h3>Extra Credit Project</h3>
                 <p>Additional research and implementation of advanced algorithms.</p>
                 <div class="links">
-                    <a href="https://github.com/AkshatSharma03/akshat14-extracredit" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub -></a>
+                    <a href="https://github.com/AkshatSharma03/akshat14-extracredit" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub ↗</a>
                 </div>
             </div>
 
         </div>
     </main>
 
-    <footer><p>Copyright 2026 Akshat Sharma. All rights reserved.</p></footer>
+    <footer>
+        <a class="text-link" href="#main-content">Back to top ↑</a><p>Copyright 2026 Akshat Sharma. All rights reserved.</p></footer>
 </body>
 </html>

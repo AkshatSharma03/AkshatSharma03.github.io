@@ -7,18 +7,23 @@
     <title>Selected Work | Akshat Sharma</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css?v=20261210-portfolio">
-    <link rel="stylesheet" href="css/comic.css?v=gallery">
+    <link rel="stylesheet" href="css/comic.css?v=nav1">
+    <script defer src="navigation.js"></script>
 </head>
-<body>
+<body class="inner projects">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
         <nav aria-label="Primary navigation">
             <a class="site-name" href="index.html">Akshat Sharma</a>
-            <ul>
-                <li><a href="projects.html" class="active" aria-current="page">Work</a></li>
+            <button type="button" hidden aria-expanded="false" aria-controls="site-links">Menu</button>
+            <ul id="site-links">
+                <li><a href="projects.html" aria-current="page">Work</a></li>
+                <li><a href="work-experience.html">Experience</a></li>
                 <li><a href="research.html">Research</a></li>
                 <li><a href="publications.html">Publications</a></li>
                 <li><a href="writing.html">Writing</a></li>
+                <li><a href="speaking.html">Speaking</a></li>
+                <li><a href="assignments.html">Coursework</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
@@ -27,14 +32,17 @@
     <main class="container" id="main-content">
         <div class="page-header">
             <h1>Selected <span>work</span></h1>
-            <p>Civic technology, evaluation systems, and a proposed assurance assessment.</p>
-            <nav class="page-jump-links" aria-label="Case studies and experience">
-                <a class="text-link" href="#prybar">Prybar</a>
-                <a class="text-link" href="#evaluation-platform">Social Value Score</a>
-                <a class="text-link" href="#ai-assurance">Assessment plan</a>
-                <a class="text-link" href="work-experience.html">Professional experience</a>
-            </nav>
+            <p>Civic technology, campaign evaluation and AI governance.</p>
         </div>
+
+        <nav class="highlights overview" aria-label="On this page">
+            <a href="#prybar"><strong>Prybar</strong>Explore maps, bills and public records</a>
+            <a href="#evaluation-platform"><strong>Social Value Score</strong>Forecast a campaign’s public benefit</a>
+            <a href="#ai-assurance"><strong>AI assurance</strong>Proposed risk assessment for Prybar</a>
+            <a href="#goniva"><strong>GoNiva</strong>Hotel search backed by a $7,500 grant</a>
+            <a href="#search-tool"><strong>Multilingual search</strong>Find and extract content across languages</a>
+            <a href="#faculty"><strong>AI in education</strong>Faculty guidance and student feedback</a>
+        </nav>
 
         <section class="project-list" aria-label="Case studies and assessment plan">
             <article class="project-card project-card-featured" id="prybar">
@@ -161,7 +169,7 @@
 
         <section class="experience-section other-projects" aria-labelledby="other-projects-heading">
             <h2 id="other-projects-heading">Other projects</h2>
-            <article class="project-card">
+            <article class="project-card" id="goniva">
                 <div class="project-content">
                     <div class="project-header">
                         <div>
@@ -184,7 +192,7 @@
                 </div>
             </article>
 
-            <article class="project-card">
+            <article class="project-card" id="search-tool">
                 <div class="project-content">
                     <div class="project-header">
                         <div>
@@ -207,7 +215,7 @@
                 </div>
             </article>
 
-            <article class="project-card">
+            <article class="project-card" id="faculty">
                 <div class="project-content">
                     <div class="project-header">
                         <div>
@@ -234,6 +242,7 @@
     </main>
 
     <footer>
+        <a class="text-link" href="#main-content">Back to top ↑</a>
         <p>© 2026 Akshat Sharma</p>
         <div>
             <a href="https://www.linkedin.com/in/sharma-akshat03/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
