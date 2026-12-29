@@ -228,3 +228,16 @@ a:focus-visible {outline:3px dashed #111;outline-offset:3px}
 .service-story p {font:17px/1.5 Georgia,serif;margin:6px 0 22px}
 .service-story a {margin-top:auto;border-top:2px solid var(--ink);padding-top:15px;font:bold 16px/1.4 Arial,sans-serif}
 @media(max-width:820px){.service-grid{grid-template-columns:1fr}}
+
+.gallery {margin:16px 0 22px}
+.gallery summary {
+  cursor:pointer;
+  padding:10px 14px;
+  border:2px solid;
+  border-radius:10px;
+  background:var(--paper);
+  font:bold 15px/1.5 monospace;
+}
+.gallery summary:hover {background:var(--lime)}
+.gallery summary:focus-visible {outline:3px dashed var(--ink);outline-offset:3px}
+.gallery .shots {margin:16px 0 0}
