@@ -7,7 +7,7 @@
     <title>Selected Work | Akshat Sharma</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css?v=20261210-portfolio">
-    <link rel="stylesheet" href="css/comic.css">
+    <link rel="stylesheet" href="css/comic.css?v=svs1">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -42,7 +42,20 @@
                 <div class="project-content">
                     <h2 class="project-title">Social Value Score</h2>
                     <p class="case-summary">I built FactSpread’s Social Value Score (SVS) platform to help researchers compare civic and public health campaigns. It estimates how many people a campaign could reach and expresses its potential social benefit in dollars.</p>
-                    <p>When I review a result, I start with the evidence behind the dollar estimate. Then I vary the assumptions to see whether the same campaign still ranks first. A change in ranking tells me which assumptions deserve a closer look before anyone acts on the projection.</p>
+                    <section class="svs-example" aria-labelledby="svs-results">
+                        <h3 id="svs-results">What could an LED campaign save Maryland households?</h3>
+                        <p>I modeled a hypothetical $5,000 campaign on Meta encouraging Maryland households to replace one incandescent bulb with an LED. The ads would run for 14 days. SVS projected <strong>$3.05 million in gross electricity savings</strong> over the bulbs’ modeled years of use, before campaign costs. No ads ran and no savings were measured.</p>
+                        <video controls playsinline preload="metadata" poster="assets/svs/brief.jpg" width="850" height="620" aria-label="Silent walkthrough of the Maryland LED forecast, household savings model and assumptions">
+                            <source src="assets/svs/forecast.mp4" type="video/mp4">
+                        </video>
+                        <p><strong>What drives the forecast?</strong> SVS estimated an eligible audience of about 735,000 people and $60.21 in savings per additional replacement. The scenario assumes the campaign raises the replacement rate by 6.9 percentage points.</p>
+                        <p>That last number is the assumption I’d test first. If the increase were just one percentage point, keeping everything else fixed, the projection would fall to about <strong>$442,000</strong>.</p>
+                        <div class="shots">
+                            <a href="assets/svs/brief.jpg"><img loading="lazy" src="assets/svs/brief.jpg" alt="Projected gross benefit of $3,052,597.55 in 2025 dollars">01 Campaign brief</a>
+                            <a href="assets/svs/value.jpg"><img loading="lazy" src="assets/svs/value.jpg" alt="Household savings per replacement over a modeled eight-year period">02 Savings model</a>
+                            <a href="assets/svs/method.jpg"><img loading="lazy" src="assets/svs/method.jpg" alt="Assumptions about eligible reach and the incremental action rate">03 Assumptions</a>
+                        </div>
+                    </section>
                     <dl class="case-details">
                         <div>
                             <dt>Evaluation workflow</dt>
