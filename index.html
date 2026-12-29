@@ -7,6 +7,7 @@
     <title>Akshat Sharma | Applied AI Evaluation &amp; Governance</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css?v=20261210-portfolio">
+    <link rel="stylesheet" href="css/comic.css">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -19,28 +20,48 @@
                 <li><a href="publications.html">Publications</a></li>
                 <li><a href="writing.html">Writing</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="assets/akshat-sharma-resume.pdf">Résumé</a></li>
             </ul>
         </nav>
     </header>
 
     <main class="container" id="main-content">
         <section class="hero" aria-labelledby="hero-title">
+            <div class="cover"><img src="assets/comic/title.svg" alt="Akshat Sharma" width="1145" height="170"></div>
+            <div class="art">
+                <img class="scene" src="assets/comic/audit.svg" alt="A grinning computer inspects a checklist with a magnifying glass." width="1000" height="425">
+                <figure class="hero-portrait">
+                    <a href="assets/comic/blend.webp"><img src="assets/comic/portrait.webp" width="520" height="520" fetchpriority="high" alt="Akshat Sharma against an illustrated Capitol skyline"></a>
+                </figure>
+            </div>
             <div class="hero-layout">
                 <div class="hero-content">
                     <p class="eyebrow hero-eyebrow">Applied AI Researcher · Washington, DC area</p>
                     <h1 id="hero-title">Building AI systems that can be <span>trusted.</span></h1>
                     <p class="hero-lede">I develop AI evaluation frameworks, auditable decision systems, and practical approaches to responsible AI deployment.</p>
                     <div class="hero-actions">
+                        <a href="#demo" class="btn">Watch Prybar ▶</a>
                         <a href="#selected-work-heading" class="btn btn-primary">Selected work</a>
-                        <a href="assets/akshat-sharma-resume.pdf" class="btn" download>Download résumé (PDF)</a>
                     </div>
                 </div>
-                <figure class="hero-portrait">
-                    <img src="assets/images/akshat-sharma-portrait.webp" srcset="assets/images/akshat-sharma-portrait-small.webp 320w, assets/images/akshat-sharma-portrait.webp 800w" sizes="(max-width: 640px) 112px, (max-width: 800px) 220px, 332px" alt="Akshat Sharma" width="800" height="1000" decoding="async" fetchpriority="high">
-                </figure>
+
             </div>
         </section>
+
+        <div class="demo" id="demo">
+            <p class="card-label">Prybar · Federal Records</p>
+            <h2>What’s in a school lunch bill?</h2>
+            <p>I built Prybar to help researchers follow a policy question back to the public record. In this demo, I search for “school lunch” and open H.R. 9265 to check who introduced it and which committee received it.</p>
+            <video controls playsinline preload="metadata" poster="assets/comic/search.jpg" width="1280" height="800" aria-label="Silent screen recording of a school lunch search and bill review in Prybar">
+                <source src="assets/comic/prybar.mp4" type="video/mp4">
+                <a href="assets/comic/prybar.mp4">Download the recording</a>
+            </video>
+            <div class="shots">
+                <a href="assets/comic/browse.jpg"><img loading="lazy" src="assets/comic/browse.jpg" alt="Federal Records browser">01 Browse bills</a>
+                <a href="assets/comic/search.jpg"><img loading="lazy" src="assets/comic/search.jpg" alt="Three school lunch results">02 See matches</a>
+                <a href="assets/comic/bill.jpg"><img loading="lazy" src="assets/comic/bill.jpg" alt="H.R. 9265, introduced by André Carson and referred to the House Committee on Education and Workforce">03 Review the bill</a>
+            </div>
+            <a class="btn" href="https://prybar.info/?view=federal" target="_blank" rel="noopener">Try Prybar ↗</a>
+        </div>
 
         <section class="section expertise-section" aria-labelledby="expertise-heading">
             <h2 id="expertise-heading">Areas of expertise</h2>
